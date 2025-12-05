@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "RouteSync",
+    "slug": "routesync",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF4444"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.routesync.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "RouteSync needs your location to show nearby rides and track your trip.",
+        "NSLocationAlwaysUsageDescription": "RouteSync needs your location to provide real-time ride tracking even when the app is in background.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "RouteSync needs your location for ride tracking and navigation.",
+        "NSCameraUsageDescription": "RouteSync needs camera access to update your profile picture and verify documents.",
+        "NSPhotoLibraryUsageDescription": "RouteSync needs photo library access to upload profile pictures.",
+        "NSMicrophoneUsageDescription": "RouteSync needs microphone access for in-app calling with drivers/riders.",
+        "UIBackgroundModes": ["location", "fetch", "remote-notification"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF4444"
+      },
+      "package": "com.routesync.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "RECORD_AUDIO",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ],
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-location",
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "RouteSync needs access to your photos to update your profile picture."
+        }
+      ]
+    ],
+    "scheme": "routesync",
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    },
+    "owner": "your-expo-account"
+  }
+}

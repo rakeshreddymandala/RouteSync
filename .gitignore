@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# Local env files
+.env
+.env*.local
+.env.development
+.env.production
+
+# Typescript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# Android
+*.apk
+*.aab
+google-services.json
+
+# iOS
+*.ipa
+GoogleService-Info.plist
+Pods/
+
+# Testing
+coverage/
